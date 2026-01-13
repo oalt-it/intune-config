@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DefaultAssociations>
+
+  <!-- ===============================
+       PDF Documents → Adobe Acrobat
+       =============================== -->
+  <Association Identifier=".pdf"
+               ProgId="AcroExch.Document.DC"
+               ApplicationName="Adobe Acrobat Reader DC" />
+
+  <!-- ===============================
+       Web Content → Microsoft Edge
+       =============================== -->
+  <Association Identifier=".htm"
+               ProgId="MSEdgeHTM"
+               ApplicationName="Microsoft Edge" />
+
+  <Association Identifier=".html"
+               ProgId="MSEdgeHTM"
+               ApplicationName="Microsoft Edge" />
+
+  <Association Identifier="http"
+               ProgId="MSEdgeHTM"
+               ApplicationName="Microsoft Edge" />
+
+  <Association Identifier="https"
+               ProgId="MSEdgeHTM"
+               ApplicationName="Microsoft Edge" />
+
+</DefaultAssociations>
